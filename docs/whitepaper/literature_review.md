@@ -1,0 +1,19 @@
+# Literature Review: Liquidity-Adjusted Household Solvency, Credit Frictions, and Macroeconomic Stress
+
+**Study:** Canadian Household Financial Resilience Study (CHFRI) | Pennywise 2.0 (`bepennywise.co`)  
+**Repository:** `pennywise-ca/chfri-methodology` (`docs/whitepaper/literature_review.md`)  
+**Canonical Anchor:** Q4 2026 Pre-December Anchor (as of Nov 30, 2026)
+
+## 1. Balance Sheet Illusion vs. Cash-Flow Solvency
+Traditional household balance-sheet assessments evaluate net worth additively across real estate, financial assets, and liabilities, implicitly treating illiquid housing equity and tax-sheltered retirement balances as frictionless cash substitutes. Life-cycle and buffer-stock models (Modigliani & Brumberg, 1954; Deaton, 1991; Carroll, 1997) emphasize precautionary liquidity buffers against income and expenditure shocks, while the *wealthy hand-to-mouth* literature (Kaplan, Violante, & Weidner, 2014) demonstrates that households holding substantial net wealth in illiquid assets can still face acute cash-flow fragility when liquid buffers are thin.
+
+In the Canadian setting, high residential property valuations and mortgage leverage can create a pronounced divergence between net worth and cash-flow resilience—particularly across mid-career borrowing cohorts and under higher debt-service burdens. Evaluating solvency requires pairing after-tax cash flow and liquid reserve runway with balance-sheet leverage rather than relying on gross net worth alone.
+
+## 2. Canadian Statutory & Regulatory Debt Mechanics
+Unlike U.S. residential mortgages that typically compound monthly, Canadian mortgages are governed by Section 6 of the federal *Interest Act* (R.S.C., 1985, c. I-15), under which quoted nominal annual rates compound semi-annually (not in advance). Qualifying and renewal stress assessments also interact with Office of the Superintendent of Financial Institutions (OSFI) Guideline B-20 underwriting rules, including the November 21, 2024 uninsured straight-switch minimum qualifying rate exemption and portfolio loan-to-income (LTI) considerations, which distinguish contractual payment resets from refinancing or HELOC restructuring constraints.
+
+## 3. Tax-Friction Haircuts, Revolving Credit & Subsistence Floors
+Liquidating financial assets to cover cash deficits is rarely frictionless. Registered retirement accounts and taxable investment holdings face statutory withholding or tax realization frictions (including *Income Tax Regulations* s. 103 rules and capital gains inclusion), while undrawn home-equity lines of credit (HELOCs) are revocable credit facilities rather than guaranteed cash reserves—especially when property value declines compress loan-to-value (LTV) and combined LTV (CLTV) headroom. Household cash-flow surplus must also account for non-discretionary subsistence baselines such as Statistics Canada's Market Basket Measure (MBM, Table `11-10-0066-01`, including the December 23, 2025 correction to the 2024 Toronto 2023-base food and total thresholds and Nunavut's distinct reference family and *Inuusiqattiarniq* component).
+
+## 4. Copula Dependence & Non-Linear Composite Aggregation
+Modeling joint tail risk across income, debt service, housing values, and liquid assets benefits from copula dependence structures grounded in Sklar's theorem (Sklar, 1959; archival record `hal-04094463`), such as Student's $t$-copulas that capture tail co-movement under macro stress. Aggregating multi-dimensional resilience indicators via a Constant Elasticity of Substitution (CES) harmonic structure ($\rho = -1.0$, with positive floor guards) prevents high illiquid equity from masking severe liquidity shortfalls.
