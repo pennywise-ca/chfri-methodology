@@ -1,34 +1,29 @@
-﻿# Canadian Household Financial Resilience Index (CHFRI) — Whitepaper Monograph Index
+# Canadian Household Financial Resilience Study (CHFRI) — Monograph v1.0
 
 **Author:** Jeremy Pillon, CFP®  
-**Research Initiative:** Pennywise 2.0 (`bepennywise.co`)  
-**Companion Commentary:** *The Resilience Index* (`theresilienceindex.substack.com`)  
-**Canonical Baseline:** Q4 2026 Pre-December Anchor (as of November 30, 2026)  
+**Repository:** `pennywise-ca/chfri-methodology` (Public Methodology & Whitepaper Documentation)  
 
 ---
 
-## Published Monograph Chapters (`v1.0`)
+## Monograph Table of Contents
 
-1. **[Chapter 1: The Canadian Balance Sheet Illusion (`chapter_01.md`)](./chapter_01.md)**  
-   Critique of additive net worth, Real Discretionary Surplus ($\text{RDS}_i$), and the lifecycle resilience trough at ages 35–44 (`38.9 / 100`).
-2. **[Chapter 2: Statutory Amortization, Liquidation Haircuts, and the Deficit-to-Default Bridging Gap (`chapter_02.md`)](./chapter_02.md)**  
-   Canadian semi-annual mortgage compounding (*Interest Act* s. 6), OSFI Guideline B-20 HELOC covenant freezes (`6.54%` at `-30%` HPI), statutory RRSP/RRIF withholding (*ITR* s. 103), and four-stage liquidity exhaustion ($\text{MLE}_i$).
-3. **[Chapter 3: Empirical Data Architecture, Student's *t*-Copula Microsimulation, and CES Index Construction (`chapter_03.md`)](./chapter_03.md)**  
-   Harmonization of six repeated cross-sectional StatCan SFS waves (`13M0006X`, $N_{\text{SFS}} = 72,295$, 1999–2023), $N_{\text{syn}} = 500,000$ Student's *t*-copula ($\nu = 4$) synthetic vault across 26 SGC strata, and non-compensatory CES harmonic aggregation ($\rho = -1.0$, $\epsilon = 1.0$).
-4. **[Chapter 4: Macroeconomic Stress-Testing Framework, Asymmetric Stagflation, and Regional Vulnerability Heterogeneity (`chapter_04.md`)](./chapter_04.md)**  
-   Dual DSR reporting eliminating zero-debt dilution bias, multi-factor macro stress matrix (`15.43%` baseline to `32.56%` Asymmetric Stagflation), and regional shock bifurcation across 26 SGC strata.
-5. **[Literature Review (`literature_review.md`)](./literature_review.md)**  
-   Theoretical and empirical synthesis spanning life-cycle buffer-stock models, Wealthy Hand-to-Mouth dynamics, copula tail dependence, and Canadian prudential regulation.
+- **[Chapter 1: Institutional Motivation, Literature Foundations, and the Net-Worth Illusion](chapter_01.md)**  
+  Why aggregate household net worth masks cash-flow and liquidity fragility across Canadian lifecycle cohorts.
+- **[Chapter 2: Data Architecture, Six-Wave SFS Harmonization, and Student's $t_4$-Copula Synthesis](chapter_02.md)**  
+  Harmonization of Statistics Canada's Survey of Financial Security (`13M0006X`, 1999–2023; six repeated cross-sectional waves; $N = 72,295$) and generation of the 500,000-profile Student's $t_4$-copula synthetic vault across 26 SGC regions (with 100,000-profile parity validation; Sklar, 1959).
+- **[Chapter 3: Mathematical Specification of the CHFRI Engine and Statutory Canadian Frictions](chapter_03.md)**  
+  Residual Disposable Surplus ($RDS$), dynamic revolving credit exhaustion ($MLE_{\text{dynamic}}$), Constant Elasticity of Substitution (CES) non-compensatory pillar aggregation ($\rho = -1.0$, $\epsilon = 1.0 > 0$), *Interest Act* s. 6 semi-annual mortgage compounding, OSFI Guideline B-20 MQR and `65%` HELOC LTV caps, *Income Tax Regulations* s. 103 withholding schedules, and *Income Tax Act* ss. 227(4)–(4.2) and 224.1 Crown trusts.
+- **[Chapter 4: National & Regional Stress Simulation Results (H1–H8)](chapter_04.md)**  
+  Empirical distribution of CHFRI scores across age cohorts, SGC regions, rate shocks (`4.40%` PAG, `4.95%` Prime, `5.50%` Renewal, `7.50%` MQR), `-30%` HPI HELOC freeze cliffs (`6.54%`), and stagflation scenarios (`32.56%` deficit incidence).
+- **[Chapter 5: Synthesis, Out-of-Sample Q4 2026 Validation, Policy Implications, and the Phase II Research Roadmap](chapter_05.md)**  
+  Empirical synthesis (`H1–H8`), Deaton (1997) Age–Period–Cohort results, dynamic revolving compounding corroboration (Bank of Canada SAN `2026-3`), December 9–11, 2026 out-of-sample macro validation box, practitioner/regulatory implications, and Phase II modules (`H11–H14`).
+- **[Appendix A: Canonical 20-Persona Household Stress Matrix (`P-01`–`P-20`)](appendix_a_20_personas.md)**  
+  Reconciled empirical medoid balance sheets, multi-tier *Interest Act* s. 6 cash-flow outcomes, and stagflation dynamic revolving runways across 20 representative Canadian household archetypes.
 
 ---
 
-## Publication Figures (`docs/assets/`, 300 DPI)
+## Reproducibility & Dual-Anchor Governance
 
-* `fig_01_wealth_cashflow_decoupling.png` — Figure 1.1: Lifecycle Net Worth vs. Median CHFRI Score
-* `fig_01_kde_ridge_cohorts.png` — Figure 1.2: Normalized KDE Distribution of CHFRI Scores Across Age Cohorts
-* `fig_02_bridging_gap.png` — Figure 2.1: Observed Arrears vs. Active Cash Deficits & Four-Stage Liquidity Cascade
-* `fig_02_heloc_freeze_curve.png` — Figure 2.2: Pro-Cyclical OSFI Guideline B-20 HELOC Collateral Contraction Curve
-* `fig_03_copula_tail_dependence.png` — Figure 3.1: Student's *t*-Copula ($\nu = 4$) Tail Dependence & SFS Marginal Fidelity
-* `fig_03_ces_aggregation_surface.png` — Figure 3.2: Non-Compensatory CES Harmonic Aggregation vs. Additive Linear Scoring
-* `fig_04_dilution_bias_cohorts.png` — Figure 4.1: Eliminating Zero-Debt Dilution Bias & Life-Stage Carrying Concentration
-* `fig_04_stagflation_regional_matrix.png` — Figure 4.2: Asymmetric Stagflation Cliff & Regional Shock Transmission Across Canada
+- **Frozen Monograph v1.0 Baseline (November 30, 2026):** Chapters 1 through 4 are anchored to a `2.50%` Bank of Canada overnight rate, `4.70%` Prime rate, `3.1%` October 2026 CPI, and pre-revision Q2 2026 National Balance Sheet Accounts (`14.52%` household debt service ratio; `$19.1 trillion` household net worth).
+- **Out-of-Sample Q4 2026 Catalysts (Chapter 5, Section 5.2):** Segregates post-freeze macro releases—specifically the December 9, 2026 Bank of Canada `+25 bps` hike to `2.75%` (`~4.95%` implied Prime) and the December 11, 2026 Statistics Canada Q3 2026 NBSA release (`$19.5 trillion` net worth, `14.45%` DSR, `177.2%` credit market debt-to-disposable income, `3.0%` saving rate)—to evaluate model predictions strictly out of sample.
+- **Privacy & Synthetic Data Guarantee:** No personally identifiable records or proprietary source code are distributed in this public documentation repository. All synthetic profiles are statistically calibrated micro-simulations derived from public-use Statistics Canada aggregates.
